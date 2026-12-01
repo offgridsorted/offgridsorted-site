@@ -53,6 +53,8 @@ GUIDES = [
      "Short days, a low sun and long shadows, with BOM-based winter numbers for every state and what helps.", "live"),
     ("summer-heat-fridge-solar-battery", "Summer camping: what heat does to your fridge, solar and battery", "Fridges",
      "Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.", "live"),
+    ("dometic-cfx3-45-power-use", "Dometic CFX3 45: how much power it uses, and the battery and solar it needs", "Fridges",
+     "Dometic's figure, real summer use, and the battery and solar a CFX3 45 needs, state by state.", "live"),
 ]
 
 LOGO = '''<svg viewBox="0 0 420 300" width="{w}" height="{h}" role="img" aria-label="Off-Grid Sorted">
@@ -145,6 +147,11 @@ FAQS = {
         ("Why does my 12V fridge use more power in summer?", "It works like a home air conditioner: the hotter it is around the fridge, the more often it runs. Dometic tests its CFX3 range at 32\u00b0C outside, and Snowys says a fridge in a baking toolbox can drain your battery about twice as fast."),
         ("Do solar panels make less power on hot days?", "Yes. Most panels lose about 0.3 to 0.5% of their power for every degree above 25\u00b0C, and in full sun they run 20 to 25\u00b0C hotter than the air. Expect roughly 10 to 20% less on a hot day, more for flexible panels stuck to a roof."),
         ("Can a lithium battery get too hot to charge?", "Yes. Many lithium batteries are rated to charge only up to about 45 to 50\u00b0C, and their built-in protection may stop charging when they get too hot. Keep the battery out of direct sun, ideally inside the van."),
+    ],
+    "dometic-cfx3-45-power-use": [
+        ("How much power does a Dometic CFX3 45 use?", "Dometic rates it at 1.03Ah per hour at 32\u00b0C outside and 4\u00b0C inside, about 25Ah a day with the lid shut. In a real Aussie summer we estimate about 30Ah a day, and up to about 50Ah in a closed, hot car or canopy."),
+        ("How long will a 100Ah lithium battery run a CFX3 45?", "About three days in summer on its own with no charging, using about 90Ah of usable power at roughly 30Ah a day. A 100Ah AGM gets you about a day and a half, because you should only use about half of it."),
+        ("How much solar does a CFX3 45 need?", "In summer, about 100W in full sun covers the fridge alone almost anywhere in Australia. In a southern winter you need roughly double, about 180W in Victoria and 210W in Tasmania, based on Bureau of Meteorology averages."),
     ],
 }
 
@@ -321,6 +328,7 @@ GUIDE_PHOTOS = {
     "smart-alternator-check": ("alpine-way", "The Alpine Way road winding through the mountains"),
     "solar-blanket-vs-fixed-panel": ("macdonnell-view", "Looking out over the MacDonnell Ranges on a clear day"),
     "van-power-basics": ("walls-of-jerusalem", "A still lake below the mountains at Walls of Jerusalem, Tasmania"),
+    "dometic-cfx3-45-power-use": ("macdonnell-hills", "Hills in the MacDonnell Ranges, Northern Territory"),
     "will-my-fridge-last": ("tasmania-sunrise", "Sunrise over the Tasmanian wilderness"),
     "winter-solar-not-keeping-up": ("snowy-tasmania-road", "A snowy mountain road in Tasmania's southwest"),
 }
