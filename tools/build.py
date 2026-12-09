@@ -53,6 +53,8 @@ GUIDES = [
      "Short days, a low sun and long shadows, with BOM-based winter numbers for every state and what helps.", "live"),
     ("summer-heat-fridge-solar-battery", "Summer camping: what heat does to your fridge, solar and battery", "Fridges",
      "Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.", "live"),
+    ("landcruiser-79-troopy-dual-battery", "LandCruiser 79 and Troopy dual battery setup: what to know before you buy", "4WDs",
+     "Why the 70 Series needs a DC-DC charger, V8 vs 2.8 battery spots, Troopy space and three budgets.", "live"),
 ]
 
 LOGO = '''<svg viewBox="0 0 420 300" width="{w}" height="{h}" role="img" aria-label="Off-Grid Sorted">
@@ -145,6 +147,11 @@ FAQS = {
         ("Why does my 12V fridge use more power in summer?", "It works like a home air conditioner: the hotter it is around the fridge, the more often it runs. Dometic tests its CFX3 range at 32\u00b0C outside, and Snowys says a fridge in a baking toolbox can drain your battery about twice as fast."),
         ("Do solar panels make less power on hot days?", "Yes. Most panels lose about 0.3 to 0.5% of their power for every degree above 25\u00b0C, and in full sun they run 20 to 25\u00b0C hotter than the air. Expect roughly 10 to 20% less on a hot day, more for flexible panels stuck to a roof."),
         ("Can a lithium battery get too hot to charge?", "Yes. Many lithium batteries are rated to charge only up to about 45 to 50\u00b0C, and their built-in protection may stop charging when they get too hot. Keep the battery out of direct sun, ideally inside the van."),
+    ],
+    "landcruiser-79-troopy-dual-battery": [
+        ("Do I need a DC-DC charger in a LandCruiser 79?", "Yes. REDARC lists the 76 and 79 Series diesels with a temperature-compensating alternator that drops to about 13.2V when warm, which may only charge a second battery to 60 to 70% through an isolator. A DC-DC charger fills it properly."),
+        ("Can I fit a second battery under the bonnet of a 2.8 LandCruiser 70?", "Check first. Most under-bonnet trays are made for the V8, and a South African site found no shop listing a 2.8 bracket. Ask where the battery goes before you buy, or fit it in a canopy, under-tray box or the back of a Troopy."),
+        ("Can I run my fridge off the LandCruiser's factory twin batteries?", "It's not a good idea. REDARC says factory twin batteries are wired together and aren't ideal for camping. Run a fridge off them and you risk being unable to start the car. Fit a separate second battery with its own DC-DC charger."),
     ],
 }
 
@@ -307,6 +314,7 @@ PEXELS = {"outback-red-track": 32915493, "dampier-cliffs": 33191831, "gum-tree-r
 
 # (photo, alt text) for each guide
 GUIDE_PHOTOS = {
+    "landcruiser-79-troopy-dual-battery": ("gum-tree-road", "A road through gum trees in the Australian bush"),
     "summer-heat-fridge-solar-battery": ("outback-red-track", "A red dirt track through the Australian outback on a hot, clear day"),
     "4wd-dual-battery-basics": ("outback-dirt-road", "A remote red dirt road through the Australian outback"),
     "battery-size-for-12v-fridge": ("cradle-mountain-picnic", "A picnic table at a bush campsite near Cradle Mountain, Tasmania"),
