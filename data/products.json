@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-06",
- "checked_label": "6 November 2026",
+ "checked": "2026-12-10",
+ "checked_label": "10 December 2026",
  "cats": {
   "battery_100": [
    {
@@ -47,7 +47,7 @@
     "stores": [
      {
       "store": "iTechworld",
-      "price": 579,
+      "price": 629,
       "url": "https://itechworld.com.au/products/12v-120ah-lithium-battery-with-bluetooth-itech120x-pro",
       "was": 999
      },
@@ -142,8 +142,7 @@
       "store": "Renogy Australia",
       "price": 849.99,
       "url": "https://au.renogy.com/products/reserve-mini-smart-12v-200ah-300ah-lifepo4-battery?variant=45045457125469",
-      "was": 999.99,
-      "label": "pre-order, due Nov"
+      "was": 999.99
      }
     ]
    },
@@ -151,13 +150,14 @@
     "tier": "Mid-range",
     "role": "main",
     "name": "iTechworld iTECH200SS Super Slim",
-    "price": 1149,
+    "price": 1199,
     "store": "iTechworld",
     "url": "https://itechworld.com.au/products/12v-200ah-super-slim-lithium-battery-with-bluetooth-itech200ss",
     "why": "Phone app, a strong 200A output and a 5-year Aussie warranty, in a slim 12.6cm shape that fits a van wall or under a seat. In stock.",
     "downside": "No heater, so it won't charge in freezing weather. The Renogy under Other good options has one.",
     "warranty": 5,
-    "kg": 25.5
+    "kg": 25.5,
+    "rrp": 1699
    },
    {
     "tier": "Premium",
@@ -187,7 +187,7 @@
     "tier": "Premium",
     "role": "other",
     "name": "Enerdrive B-TEC Ultra 200Ah",
-    "price": 1652,
+    "price": 1503.29,
     "store": "Solar 4 RVs",
     "url": "https://www.solar4rvs.com.au/products/enerdrive-b-tec-ultra-12v-200ah-lithium-battery-ip67-waterproof",
     "why": "A long-time favourite of caravan builders, now with a built-in heater, Bluetooth monitoring and a waterproof case.",
@@ -228,7 +228,7 @@
     "stores": [
      {
       "store": "iTechworld",
-      "price": 1996,
+      "price": 2299,
       "url": "https://itechworld.com.au/products/12v-400ah-lithium-battery-with-bluetooth-itech400x-pro",
       "was": 3499
      },
@@ -264,7 +264,7 @@
     "stores": [
      {
       "store": "Solar 4 RVs",
-      "price": 3304,
+      "price": 3006.58,
       "url": "https://www.solar4rvs.com.au/products/enerdrive-b-tec-ultra-12v-200ah-lithium-battery-ip67-waterproof"
      }
     ]
@@ -314,7 +314,7 @@
     "stores": [
      {
       "store": "iTechworld",
-      "price": 999,
+      "price": 1239.66,
       "url": "https://itechworld.com.au/products/pro-gofurther-battery-box-bundle-with-itechdcdc40-battery-charger-and-itech120x-pro-lithium-battery",
       "was": 1698
      }
@@ -324,7 +324,7 @@
     "tier": "Mid-range",
     "role": "other",
     "name": "iTechworld GoFurther box with 100Ah",
-    "price": 968.06,
+    "price": 1113.56,
     "store": "iTechworld",
     "url": "https://itechworld.com.au/products/itechworld-premium-gofurther-dual-battery-system-100ah-lithium-lifepo4-with-40a-dcdc-charger",
     "why": "The same box, if the 120Ah version is sold out.",
@@ -495,7 +495,7 @@
     "tier": "Budget",
     "role": "other",
     "name": "iTechworld 40A DC-DC",
-    "price": 299,
+    "price": 349,
     "store": "iTechworld",
     "url": "https://itechworld.com.au/products/new-dcdc-40a-itechdcdc40",
     "why": "Takes a wider range of panels than the Renogy and handles smart alternators.",
@@ -592,7 +592,7 @@
     "tier": "Premium",
     "role": "other",
     "name": "REDARC BCDC Classic 40A",
-    "price": 699,
+    "price": 715,
     "store": "REDARC",
     "url": "https://www.redarcelectronics.com/au/dual-input-40a-under-bonnet-dc-battery-charger",
     "why": "The pick if the charger has to sit in the engine bay.",
@@ -614,7 +614,7 @@
     "stores": [
      {
       "store": "Renogy Australia",
-      "price": 299.99,
+      "price": 351.99,
       "url": "https://au.renogy.com/products/12v-30-50a-dc-dc-on-board-battery-charger-with-mppt?variant=43535508045917"
      }
     ]
@@ -643,11 +643,11 @@
     "tier": "Mid-range",
     "role": "other",
     "name": "REDARC BCDC Classic 50A",
-    "price": 769,
+    "price": 785,
     "store": "REDARC",
     "url": "https://www.redarcelectronics.com/au/dual-input-50a-under-bonnet-dc-battery-charger",
     "why": "REDARC's under-bonnet option at 50A.",
-    "downside": "No app, and only about $130 less than the premium Alpha."
+    "downside": "No app, and it now costs a little more than the premium Alpha at Home of 12 Volt."
    },
    {
     "tier": "Premium",
@@ -681,9 +681,18 @@
     "store": "Home of 12 Volt",
     "url": "https://www.homeof12voltonline.com.au/products/redarc-alpha-50-bcdcr-dc-battery-manager-system",
     "why": "Charger and an accurate battery monitor in one matched kit, all in one app.",
-    "downside": "About $300 more than an Alpha plus a Victron SmartShunt bought separately.",
-    "rrp": 1499,
-    "warranty": 2
+    "downside": "About $580 more than an Alpha plus a Victron SmartShunt bought separately.",
+    "warranty": 2,
+    "stores": [
+     {
+      "store": "Home of 12 Volt",
+      "price": 1480,
+      "url": "https://www.homeof12voltonline.com.au/products/redarc-alpha-50-bcdcr-dc-battery-manager-system",
+      "was": 1499,
+      "in_stock": false,
+      "label": "out of stock when checked"
+     }
+    ]
    },
    {
     "tier": "Premium",
@@ -722,7 +731,9 @@
       "store": "Hard Korr",
       "price": 369.0,
       "url": "https://hardkorr.com/products/200w-solar-blanket-with-perc-cell-technology",
-      "was": 469
+      "was": 469,
+      "in_stock": false,
+      "label": "out of stock when checked"
      }
     ]
    },
@@ -740,8 +751,9 @@
     "stores": [
      {
       "store": "iTechworld",
-      "price": 369,
-      "url": "https://itechworld.com.au/collections/solar-panel-folding-kits/products/200w-solar-blanket-kit-panel-for-caravan-camping-boats-4wd-motorhome"
+      "price": 399,
+      "url": "https://itechworld.com.au/collections/solar-panel-folding-kits/products/200w-solar-blanket-kit-panel-for-caravan-camping-boats-4wd-motorhome",
+      "was": 599
      }
     ]
    },
@@ -820,7 +832,7 @@
      },
      {
       "store": "REDARC",
-      "price": 429.0,
+      "price": 449,
       "url": "https://www.redarcelectronics.com/au/200w-monocrystalline-solar-panel-black"
      }
     ]
@@ -892,7 +904,7 @@
      },
      {
       "store": "REDARC",
-      "price": 1287.0,
+      "price": 1347,
       "url": "https://www.redarcelectronics.com/au/200w-monocrystalline-solar-panel-black"
      }
     ]
@@ -923,7 +935,7 @@
     "stores": [
      {
       "store": "Renogy Australia",
-      "price": 218.99,
+      "price": 242.99,
       "url": "https://au.renogy.com/products/renogy-1000w-12v-to-230v-pure-sine-wave-inverter-with-ups-function?variant=43535508406365"
      }
     ]
@@ -1020,7 +1032,7 @@
     "stores": [
      {
       "store": "Renogy Australia",
-      "price": 336.99,
+      "price": 395.99,
       "url": "https://au.renogy.com/products/renogy-2000-12v-to-230v-pure-sine-wave-inverter-with-ups-function?variant=43535507980381"
      }
     ],
@@ -1086,7 +1098,7 @@
     "tier": "Premium",
     "role": "other",
     "name": "Victron Phoenix 12/2000 Smart",
-    "price": 922.44,
+    "price": 922.95,
     "store": "Solar 4 RVs",
     "url": "https://www.solar4rvs.com.au/products/victron-12v-2000va-phoenix-smart-inverter",
     "why": "Top build quality with a built-in app, ideal in a full Victron system.",
@@ -1115,12 +1127,11 @@
     "tier": "Budget",
     "role": "other",
     "name": "iTechworld BM500 Monitor",
-    "price": 99,
+    "price": 149,
     "store": "iTechworld",
     "url": "https://itechworld.com.au/products/itechbm500-new-2025-model-500amp-battery-monitor-with-shunt",
     "why": "Same job and price from an Aussie lithium specialist.",
     "downside": "1-year warranty, no app.",
-    "rrp": 149,
     "warranty": 1
    },
    {
@@ -1151,9 +1162,8 @@
      },
      {
       "store": "Campervan Builders",
-      "price": 143.1,
-      "url": "https://campervanbuilders.com.au/products/victron-smartshunt-500a-50mv-supplier-code-shu050150050",
-      "was": 159
+      "price": 159,
+      "url": "https://campervanbuilders.com.au/products/victron-smartshunt-500a-50mv-supplier-code-shu050150050"
      }
     ]
    },
@@ -1180,15 +1190,16 @@
     "stores": [
      {
       "store": "Solar 4 RVs",
-      "price": 189.95,
+      "price": 189.65,
       "url": "https://www.solar4rvs.com.au/products/victron-battery-monitor-bmv-712-smart-black",
       "was": 269.5
      },
      {
       "store": "Campervan Builders",
-      "price": 210.59,
+      "price": 233.99,
       "url": "https://campervanbuilders.com.au/products/victron-battery-monitor-bmv-712-black-smart-supplier-code-bam030712200-r",
-      "was": 233.99
+      "in_stock": false,
+      "label": "out of stock when checked"
      },
      {
       "store": "Bunnings",
@@ -1696,7 +1707,9 @@
      {
       "store": "Campervan Builders",
       "price": 189.0,
-      "url": "https://campervanbuilders.com.au/products/sirocco-ii-12-24v-marine-rv-360-fan-black"
+      "url": "https://campervanbuilders.com.au/products/sirocco-ii-12-24v-marine-rv-360-fan-black",
+      "in_stock": false,
+      "label": "out of stock when checked"
      },
      {
       "store": "Caravansplus",
@@ -1793,7 +1806,7 @@
     "stores": [
      {
       "store": "iTechworld",
-      "price": 299,
+      "price": 399,
       "url": "https://www.itechworld.com.au/products/gofurther-premium-battery-box"
      }
     ]
@@ -1802,7 +1815,7 @@
     "tier": "Mid-range",
     "role": "other",
     "name": "Hardkorr Heavy Duty Battery Box (HKPBATTBOXB)",
-    "why": "A similar job for about $100 less: fire-rated ABS case, 200A isolator switch, four 50A Andersons and a 175A Anderson, with a 2-year replacement warranty.",
+    "why": "A similar job for about $200 less: fire-rated ABS case, 200A isolator switch, four 50A Andersons and a 175A Anderson, with a 2-year replacement warranty.",
     "downside": "Max battery 330 x 180 x 240mm, so many 120Ah lithiums are a tight fit. No monitor included.",
     "warranty": 2,
     "kg": 3.2,
@@ -2060,7 +2073,7 @@
     "stores": [
      {
       "store": "Solar 4 RVs",
-      "price": 234,
+      "price": 243.02,
       "url": "https://www.solar4rvs.com.au/products/blue-sea-safety-hub-150-fuse-block-w-neg-bar"
      },
      {
