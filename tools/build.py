@@ -52,7 +52,8 @@ GUIDES = [
     ("winter-solar-not-keeping-up", "Winter solar: why your panels aren't keeping up", "Solar",
      "Short days, a low sun and long shadows, with BOM-based winter numbers for every state and what helps.", "live"),
     ("summer-heat-fridge-solar-battery", "Summer camping: what heat does to your fridge, solar and battery", "Fridges",
-     "Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.", "live"),
+     "Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.", "live"),    ("landcruiser-300-dual-battery", "LandCruiser 300 dual battery setup", "4WDs",
+     "Smart alternator, a tight engine bay, low payload, and three LandCruiser 300 setups at different budgets.", "live"),
 ]
 
 LOGO = '''<svg viewBox="0 0 420 300" width="{w}" height="{h}" role="img" aria-label="Off-Grid Sorted">
@@ -140,6 +141,11 @@ FAQS = {
         ("Why is my solar not keeping up in winter?", "Shorter days, a low sun that hits flat roof panels at a glancing angle, and longer shadows. In southern Australia a winter day can hold only a quarter to a half of a summer day's sun, based on Bureau of Meteorology averages."),
         ("How much does a 200W solar panel make in winter?", "As a rough estimate after real-world losses, about 47Ah a day in Queensland, 34Ah in New South Wales, 22Ah in Victoria and 19Ah in Tasmania, using capital city averages."),
         ("How can I get more from my solar in winter?", "Point a portable panel or blanket at the sun and move it during the day, park in the open, keep panels clean, top up by driving through a DC-DC charger, and use a bit less power."),
+    ],
+    "landcruiser-300-dual-battery": [
+        ("Does the LandCruiser 300 have a smart alternator?", "Yes. CarsGuide lists the 300 Series as having one, and says it can drop as low as 13.2 volts once warm. Use a DC-DC charger so your second battery fills properly."),
+        ("Where can a second battery go in a LandCruiser 300?", "Under the bonnet on a made-to-fit tray from brands like ARB or Piranha, or in the back near the fridge, in the boot, a drawer system or behind the rear side panel. The back is cooler and has more room."),
+        ("How much can a LandCruiser 300 carry?", "Carsales lists a payload of about 650 to 785kg, people included, depending on the model. A lithium battery is about 17kg lighter than a 100Ah AGM."),
     ],
     "summer-heat-fridge-solar-battery": [
         ("Why does my 12V fridge use more power in summer?", "It works like a home air conditioner: the hotter it is around the fridge, the more often it runs. Dometic tests its CFX3 range at 32\u00b0C outside, and Snowys says a fridge in a baking toolbox can drain your battery about twice as fast."),
@@ -318,6 +324,7 @@ GUIDE_PHOTOS = {
     "lithium-under-the-bonnet": ("great-ocean-road", "The Great Ocean Road winding along the Victorian coast"),
     "lithium-vs-agm": ("outback-blue-sky", "Flat outback country under a clear blue sky"),
     "portable-power-stations": ("eucalypt-camp", "A tent among tall gum trees in an Australian forest"),
+    "landcruiser-300-dual-battery": ("gum-tree-road", "A dirt road lined with gum trees in the Australian bush"),
     "smart-alternator-check": ("alpine-way", "The Alpine Way road winding through the mountains"),
     "solar-blanket-vs-fixed-panel": ("macdonnell-view", "Looking out over the MacDonnell Ranges on a clear day"),
     "van-power-basics": ("walls-of-jerusalem", "A still lake below the mountains at Walls of Jerusalem, Tasmania"),
