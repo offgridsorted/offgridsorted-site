@@ -53,6 +53,8 @@ GUIDES = [
      "Short days, a low sun and long shadows, with BOM-based winter numbers for every state and what helps.", "live"),
     ("summer-heat-fridge-solar-battery", "Summer camping: what heat does to your fridge, solar and battery", "Fridges",
      "Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.", "live"),
+    ("toyota-hiace-second-battery", "Toyota Hiace: adding a second battery", "Batteries",
+     "Where a second battery goes in a Hiace, why a DC-DC charger suits it, and three setups at different budgets.", "live"),
 ]
 
 LOGO = '''<svg viewBox="0 0 420 300" width="{w}" height="{h}" role="img" aria-label="Off-Grid Sorted">
@@ -140,6 +142,11 @@ FAQS = {
         ("Why is my solar not keeping up in winter?", "Shorter days, a low sun that hits flat roof panels at a glancing angle, and longer shadows. In southern Australia a winter day can hold only a quarter to a half of a summer day's sun, based on Bureau of Meteorology averages."),
         ("How much does a 200W solar panel make in winter?", "As a rough estimate after real-world losses, about 47Ah a day in Queensland, 34Ah in New South Wales, 22Ah in Victoria and 19Ah in Tasmania, using capital city averages."),
         ("How can I get more from my solar in winter?", "Point a portable panel or blanket at the sun and move it during the day, park in the open, keep panels clean, top up by driving through a DC-DC charger, and use a bit less power."),
+    ],
+    "toyota-hiace-second-battery": [
+        ("Where should a second battery go in a Toyota Hiace?", "Usually inside the van, in the back near the fridge. It's cooler than the engine bay, keeps the fridge cables short, and there's plenty of room. Use a sealed lithium or AGM battery, held down in a proper tray or box."),
+        ("Do I need a DC-DC charger in a Hiace?", "Yes, it's the right choice either way. It works whether or not the alternator turns itself down, and it makes up for the voltage lost over the long cable from the front of the van to a battery in the back."),
+        ("How much does a Hiace second battery setup cost?", "About $650 in parts for a budget 100Ah lithium and 25A DC-DC charger, about $990 mid-range and about $2,310 premium, plus wiring and fitting. Prices checked December 2026."),
     ],
     "summer-heat-fridge-solar-battery": [
         ("Why does my 12V fridge use more power in summer?", "It works like a home air conditioner: the hotter it is around the fridge, the more often it runs. Dometic tests its CFX3 range at 32\u00b0C outside, and Snowys says a fridge in a baking toolbox can drain your battery about twice as fast."),
@@ -321,6 +328,7 @@ GUIDE_PHOTOS = {
     "smart-alternator-check": ("alpine-way", "The Alpine Way road winding through the mountains"),
     "solar-blanket-vs-fixed-panel": ("macdonnell-view", "Looking out over the MacDonnell Ranges on a clear day"),
     "van-power-basics": ("walls-of-jerusalem", "A still lake below the mountains at Walls of Jerusalem, Tasmania"),
+    "toyota-hiace-second-battery": ("macdonnell-hills", "Rolling hills of the MacDonnell Ranges in the Northern Territory"),
     "will-my-fridge-last": ("tasmania-sunrise", "Sunrise over the Tasmanian wilderness"),
     "winter-solar-not-keeping-up": ("snowy-tasmania-road", "A snowy mountain road in Tasmania's southwest"),
 }

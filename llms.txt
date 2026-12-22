@@ -27,6 +27,7 @@
 - [Solar blanket vs fixed panel: which suits you?](https://offgridsorted.com.au/guides/solar-blanket-vs-fixed-panel.html): Shade, driving, theft, weight, heat and cost per watt compared, plus who each one suits and why many get both.
 - [Winter solar: why your panels aren't keeping up](https://offgridsorted.com.au/guides/winter-solar-not-keeping-up.html): Short days, a low sun and long shadows, with BOM-based winter numbers for every state and what helps.
 - [Summer camping: what heat does to your fridge, solar and battery](https://offgridsorted.com.au/guides/summer-heat-fridge-solar-battery.html): Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.
+- [Toyota Hiace: adding a second battery](https://offgridsorted.com.au/guides/toyota-hiace-second-battery.html): Where a second battery goes in a Hiace, why a DC-DC charger suits it, and three setups at different budgets.
 
 ## About
 - [About us](https://offgridsorted.com.au/about.html)
