@@ -53,6 +53,8 @@ GUIDES = [
      "Short days, a low sun and long shadows, with BOM-based winter numbers for every state and what helps.", "live"),
     ("summer-heat-fridge-solar-battery", "Summer camping: what heat does to your fridge, solar and battery", "Fridges",
      "Why heat makes your fridge work harder, your panels make less and your battery age faster, and the easy fixes.", "live"),
+    ("engel-mt45-mr40-power-use", "Engel MT45 and MR40: how much power they use, and the battery they need", "Fridges",
+     "Engel's figures, what a 40L Engel really uses in summer heat, and the battery and solar it needs.", "live"),
 ]
 
 LOGO = '''<svg viewBox="0 0 420 300" width="{w}" height="{h}" role="img" aria-label="Off-Grid Sorted">
@@ -145,6 +147,11 @@ FAQS = {
         ("Why does my 12V fridge use more power in summer?", "It works like a home air conditioner: the hotter it is around the fridge, the more often it runs. Dometic tests its CFX3 range at 32\u00b0C outside, and Snowys says a fridge in a baking toolbox can drain your battery about twice as fast."),
         ("Do solar panels make less power on hot days?", "Yes. Most panels lose about 0.3 to 0.5% of their power for every degree above 25\u00b0C, and in full sun they run 20 to 25\u00b0C hotter than the air. Expect roughly 10 to 20% less on a hot day, more for flexible panels stuck to a roof."),
         ("Can a lithium battery get too hot to charge?", "Yes. Many lithium batteries are rated to charge only up to about 45 to 50\u00b0C, and their built-in protection may stop charging when they get too hot. Keep the battery out of direct sun, ideally inside the van."),
+    ],
+    "engel-mt45-mr40-power-use": [
+        ("How much power does an Engel MT45 use per day?", "Engel only lists a range, 0.5 to 2.6 amps at 12V, with no daily figure. Our estimate as a fridge is about 20Ah a day in mild weather, about 30Ah in normal summer use and about 40Ah on a 35\u00b0C day. As a freezer it can use about three times as much."),
+        ("How long will a 100Ah lithium battery run an Engel MT45 or MR40?", "About three summer days on its own with no charging, using about 90Ah of usable power at roughly 30Ah a day. A 100Ah AGM gets you about a day and a half, because you should only use about half of it."),
+        ("How much solar does an Engel 40 litre fridge need?", "In summer, about 100W of solar in full sun covers the fridge alone in most Australian states, based on Bureau of Meteorology averages. Allow 150 to 200W once you add lights and phones."),
     ],
 }
 
@@ -321,6 +328,7 @@ GUIDE_PHOTOS = {
     "smart-alternator-check": ("alpine-way", "The Alpine Way road winding through the mountains"),
     "solar-blanket-vs-fixed-panel": ("macdonnell-view", "Looking out over the MacDonnell Ranges on a clear day"),
     "van-power-basics": ("walls-of-jerusalem", "A still lake below the mountains at Walls of Jerusalem, Tasmania"),
+    "engel-mt45-mr40-power-use": ("gum-tree-road", "A quiet road lined with gum trees in the Australian bush"),
     "will-my-fridge-last": ("tasmania-sunrise", "Sunrise over the Tasmanian wilderness"),
     "winter-solar-not-keeping-up": ("snowy-tasmania-road", "A snowy mountain road in Tasmania's southwest"),
 }
